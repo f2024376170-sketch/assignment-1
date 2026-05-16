@@ -1,0 +1,7 @@
+
+user_input = "   jOhN dOe   "
+
+cleaned_name = user_input.strip().title()
+
+print(f"Original: '{user_input}'")
+print(f"Cleaned:  '{cleaned_name}'") 
